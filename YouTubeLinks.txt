@@ -1,0 +1,11 @@
+How to Install and Run Python with Visual Studio
+
+https://www.youtube.com/watch?v=dNFgRUD2w68
+
+PIP Install
+
+pip install pyautogui
+
+//get the screen size
+
+pip install pypiwin32
